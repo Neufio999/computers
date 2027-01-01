@@ -2,10 +2,9 @@ import random
 import time
 import os
 import sys
-if not (os.path.isfile(os.path.join(dossier, "anti_triche.py")) and os.path.isfile(os.path.join(dossier, "variables.py"))):
+if not (os.path.isfile(os.path.join(dossier, "anti_triche.py"))):
   raise ValueError("Erreur : les librairies anti_triche et variables sont introuvable")
 import anti_triche
-import variables
 class __oxo:
   class jeu:
     @staticmethod
